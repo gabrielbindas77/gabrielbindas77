@@ -32,27 +32,7 @@ Atualmente também estou expandindo meus conhecimentos em desenvolvimento Front-
 
 ---
 
-### 📂 Projetos em destaque
 
-**📚 CRUD de Livros**
-- API REST desenvolvida com Java e Spring Boot.
-- Front-End utilizando React.
-- Integração entre Front-End e Back-End com Axios.
-- Operações de cadastro, consulta, atualização e exclusão.
-
-**👨‍💼 Sistema de Funcionários e Setores**
-- Java e Spring Boot.
-- Relacionamento entre entidades com JPA.
-- DTOs, validações e tratamento personalizado de erros.
-- Relatórios e operações CRUD.
-
-**💸 Projeto de PIX com RabbitMQ**
-- Arquitetura com Producer e Consumer.
-- Comunicação assíncrona com RabbitMQ.
-- Persistência de dados com MySQL.
-- Retry, DLQ e controle de duplicidade de transações.
-
----
 
 ### 🎯 Objetivo
 
@@ -69,5 +49,17 @@ Continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em Java,
 <div align="center">
 
 **Sempre aprendendo, praticando e evoluindo! 🚀**
+
+
+
+## 📊 Estatísticas do GitHub
+
+<div align="center">
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=gabrielbindas77&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielbindas77&layout=compact&theme=tokyonight"/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=gabrielbindas77&theme=tokyonight"/>
 
 </div>
