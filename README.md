@@ -60,6 +60,4 @@ Continuar evoluindo como desenvolvedor, aprofundando meus conhecimentos em Java,
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabrielbindas77&layout=compact&theme=tokyonight"/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=gabrielbindas77&theme=tokyonight"/>
-
 </div>
